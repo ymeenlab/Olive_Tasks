@@ -1,0 +1,17 @@
+{
+  "name": "Olive Tasks (Flutter + FastAPI)",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "remoteEnv": {
+    "PATH": "${containerEnv:PATH}:/home/vscode/flutter/bin"
+  },
+  "forwardPorts": [8000],
+  "portsAttributes": {
+    "8000": { "label": "App and API", "onAutoForward": "openBrowser" }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": ["Dart-Code.flutter", "ms-python.python"]
+    }
+  }
+}

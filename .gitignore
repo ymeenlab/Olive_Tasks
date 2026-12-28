@@ -1,0 +1,9 @@
+.dart_tool/
+build/
+.flutter-plugins*
+*.iml
+.idea/
+__pycache__/
+.pytest_cache/
+backend/tasks.db
+backend/.secret_key
